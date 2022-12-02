@@ -1,5 +1,5 @@
 1. Pastikan sudah berada di branch masing-masing. (bisa cek dengan `git status`, untuk pindah branch bisa `git switch <nama_branch>`)
-2. Jalankan perintah ini di terminal: `flutter create --template=package <nama_modul>`. Pastikan anda berada di direktori utama dari repo ini saat menjalankan perintah ini.
+2. Jalankan perintah ini di terminal: `flutter create --template=package <nama_modul>`. Pastikan anda berada di *root directory* dari repo ini saat menjalankan perintah ini.
 3. Di file [`pubspec.yaml` yang ada pada *root directory*](https://github.com/E-Waste-Bank/e_waste_bank_mobile/blob/main/pubspec.yaml), tambahkan modul anda pada `dependencies`. Contohnya sebagai berikut:  
     ```yaml
     ...
