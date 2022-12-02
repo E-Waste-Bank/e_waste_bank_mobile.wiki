@@ -13,7 +13,7 @@
     
     ...
     ```
-    Jika sudah ada modul lain yang didaftarkan sebagai *dependency* pada `pubspec.yaml`, tambahkan modul anda **SETELAH** modul-modul lain tersebut.
+    Jika sudah ada modul buatan anggota lain yang didaftarkan sebagai *dependency* pada `pubspec.yaml`, tambahkan modul anda **SETELAH** modul-modul tersebut.
     > NOTE: Perhatikan indentasi yang sesuai pada file `pubspec.yaml` (2 *space* per level), karena YAML sensitif terhadap indentasi.
 4. Setelah memastikan tidak ada error (perhatikan error yang muncul di IDE), *add-commit-push* ke branch anda, kemudian PR ke staging.
 
