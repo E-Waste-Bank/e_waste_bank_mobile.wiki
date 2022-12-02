@@ -13,8 +13,26 @@
     
     ...
     ```
-    Jika sudah ada modul **buatan anggota lain** yang didaftarkan sebagai *dependency* pada `pubspec.yaml`, tambahkan modul anda **SETELAH** modul-modul buatan anggota lain tersebut.
-    > NOTE: Perhatikan indentasi yang sesuai pada file `pubspec.yaml` (2 *space* per level), karena YAML sensitif terhadap indentasi.
+    > NOTE: Perhatikan indentasi yang sesuai pada file `pubspec.yaml` (2 *space* per level), karena YAML sensitif terhadap indentasi (ya intinya mirip Python).
+
+    Jika sudah ada modul **buatan anggota lain** yang didaftarkan sebagai *dependency* pada `pubspec.yaml`, tambahkan modul anda **SETELAH** modul-modul buatan anggota lain tersebut. Contohnya, jika anda ingin mendaftarkan `module_c` pada `pubspec.yaml` yang sudah berisi sebagai berikut:
+    ```yaml
+    ...
+
+    dependencies:
+      flutter:
+        sdk: flutter
+
+      module_a:
+        path: module_a
+
+      module_b:
+        path: module_b
+    
+    ...
+    ```
+    Tambahkan modul anda setelah `module_b`, namun sebelum *dependency* lain.
+
 4. Setelah memastikan tidak ada error (perhatikan error yang muncul di IDE), *add-commit-push* ke branch anda, kemudian PR ke staging.
 
 Modified from: [Flutter: Mastering Modularization — In Several Ways](https://medium.com/flutter-community/mastering-flutter-modularization-in-several-ways-f5bced19101a)
